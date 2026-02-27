@@ -38,6 +38,11 @@ const MobileBottomNav = ({ activePath }: MobileBottomNavProps) => {
       label: '综艺',
       href: '/douban?type=show',
     },
+    {
+      icon: Star,
+      label: '齿轮',
+      href: '/gear',
+    },
   ]);
 
   useEffect(() => {
@@ -46,7 +51,7 @@ const MobileBottomNav = ({ activePath }: MobileBottomNavProps) => {
       setNavItems((prevItems) => [
         ...prevItems,
         {
-          icon: Star,
+          icon: Clover,
           label: '自定义',
           href: '/douban?type=custom',
         },
@@ -85,7 +90,10 @@ const MobileBottomNav = ({ activePath }: MobileBottomNavProps) => {
             <li
               key={item.href}
               className='flex-shrink-0'
-              style={{ width: '20vw', minWidth: '20vw' }}
+              style={{
+                width: `${100 / navItems.length}vw`,
+                minWidth: `${100 / navItems.length}vw`,
+              }}
             >
               <Link
                 href={item.href}
