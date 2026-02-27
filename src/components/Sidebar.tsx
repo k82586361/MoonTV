@@ -140,6 +140,11 @@ const Sidebar = ({ onToggle, activePath = '/' }: SidebarProps) => {
       label: '综艺',
       href: '/douban?type=show',
     },
+    {
+      icon: Star,
+      label: '齿轮编辑器',
+      href: '/gear',
+    },
   ]);
 
   useEffect(() => {
@@ -148,7 +153,7 @@ const Sidebar = ({ onToggle, activePath = '/' }: SidebarProps) => {
       setMenuItems((prevItems) => [
         ...prevItems,
         {
-          icon: Star,
+          icon: Menu,
           label: '自定义',
           href: '/douban?type=custom',
         },
